@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Arush 👋
 
-<!--
-**ARUSH-AG/ARUSH-AG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+* 🎓 Student interested in **Programming, AI, and Technology**
+* 💻 Currently learning **C, Python, and Data Structures**
+* 📚 Exploring **Open Source and GitHub Projects**
+* 🎯 Goal: To build useful projects and improve my coding skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+* C Programming
+* Python (Basic)
+* Git & GitHub
+* Problem Solving
+
+## Currently Learning
+
+* Artificial Intelligence & Data Science
+* Open Source Contribution
+
+## Projects
+
+* Basic C Programs
+* Fibonacci Series in C
+* Pattern Printing in C
+* Basic Python Programs
+---
+
+⭐ *“Small steps every day lead to big results.”*
