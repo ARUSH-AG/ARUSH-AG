@@ -22,7 +22,6 @@
 ## Projects
 
 * Basic C Programs
-* Fibonacci Series in C
 * Pattern Printing in C
 * Basic Python Programs
 ---
