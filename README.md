@@ -17,11 +17,13 @@ I focus on building efficient software, strengthening my algorithmic foundation 
 ### 🛠️ Tech Stack & Tools
 
 **Languages**
+
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 **Core Competencies & Tools**
+
 ![Data Structures & Algorithms](https://img.shields.io/badge/DSA-Problem_Solving-2EA44F?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -37,6 +39,7 @@ I focus on building efficient software, strengthening my algorithmic foundation 
 ---
 
 ### 🤝 Connect With Me
+
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ARUSH-AG)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arush-ag/)
 
